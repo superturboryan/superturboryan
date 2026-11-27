@@ -23,8 +23,7 @@
 
 ## Speaker &nbsp;🎤
 
-[**Making Connections: Practical Core Bluetooth**](https://www.youtube.com/watch?v=lslot4B_4y0)  
-iOS Conf SG 2025 🇸🇬
+[**Making Connections: Practical Core Bluetooth**](https://www.youtube.com/watch?v=lslot4B_4y0) - _iOS Conf SG 2025_ 🇸🇬
 
 <!-- 👇 DO NOT DELETE 👇 -->
 
